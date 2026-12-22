@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RRB 45-दिवसीय स्टडी ऐप — अरुण कुमार</title>
+<meta name="description" content="RRB CEN 09/2026 लैब असिस्टेंट ग्रेड-III (Chemist &amp; Metallurgist) — 45 दिनों की संपूर्ण हिंदी स्टडी ऐप, इंटरैक्टिव MCQ, टेस्ट मोड व ऑफ़लाइन शब्दकोश।">
+<meta name="theme-color" content="#0F2942">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RRB 45-Day">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./book.css">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+
+<div id="lockscreen" class="lockscreen" hidden></div>
+
+<header class="appbar" id="appbar"></header>
+
+<main id="view" tabindex="-1"><div class="boot"><div class="boot-logo">45</div><p>स्टडी ऐप खुल रहा है…</p><noscript><div style="max-width:420px;margin:16px auto;padding:14px 16px;background:#fff7ed;border:1.5px solid #f59e0b;border-radius:12px;color:#0f2942;font-size:15px;line-height:1.6;text-align:left"><b>⚠️ सही ऐप में खोलें:</b> आपका फ़ोन इसे साधारण व्यूअर में खोल रहा है जहाँ बटन काम नहीं करते।<br>1. ऊपर <b>⋮ (तीन बिंदु)</b> दबाकर <b>Open with Chrome</b> चुनें।<br>2. या फ़ोन के <b>Files / My Files → Downloads</b> में जाकर इस फ़ाइल को <b>Chrome</b> से खोलें।</div></noscript></div></main>
+
+<nav class="tabbar" id="tabbar" aria-label="मुख्य नेविगेशन">
+  <a href="#/home" data-tab="home">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.7 12 3l9 7.7V20a1 1 0 0 1-1 1h-5.2v-6.4H9.2V21H4a1 1 0 0 1-1-1z"/></svg>
+    <span>होम</span>
+  </a>
+  <a href="#/test" data-tab="test">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 2.8h6V6H9zM8 11h8M8 15h5"/></svg>
+    <span>टेस्ट</span>
+  </a>
+  <a href="#/progress" data-tab="progress">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+    <span>प्रगति</span>
+  </a>
+  <a href="#/dict" data-tab="dict">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5zM4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M8 6h8"/></svg>
+    <span>शब्दकोश</span>
+  </a>
+  <a href="#/settings" data-tab="settings">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>
+    <span>सेटिंग</span>
+  </a>
+</nav>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-grab" aria-hidden="true"></div>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>

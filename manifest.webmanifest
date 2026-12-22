@@ -1,0 +1,26 @@
+{
+  "name": "RRB 45-Day Study — लैब असिस्टेंट (C&M)",
+  "short_name": "RRB 45-Day",
+  "description": "RRB CEN 09/2026 लैब असिस्टेंट ग्रेड-III — 45 दिनों की संपूर्ण हिंदी स्टडी ऐप, इंटरैक्टिव MCQ, टेस्ट मोड व ऑफ़लाइन शब्दकोश।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#F3F6FA",
+  "theme_color": "#0F2942",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "आज का पाठ", "short_name": "पढ़ाई", "url": "./index.html#/home" },
+    { "name": "टेस्ट दें", "short_name": "टेस्ट", "url": "./index.html#/test" },
+    { "name": "शब्दकोश", "short_name": "शब्दकोश", "url": "./index.html#/dict" }
+  ]
+}
